@@ -1,0 +1,35 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHONEBOOK APPLICATION</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<section class="phone_book_application">
+<h2>PHONEBOOK APPLICATION</h2>
+
+<input type="text" id="name" placeholder="Please enter your name">
+<input type="text" id="phone" placeholder="Phonebook number">
+<button onclick="addContact()">Add Contact</button>
+
+<br><br>
+
+<input type="text" id="search" placeholder="Search by name or phone">
+<button  onclick="searchContact()">Search</button>
+<button  onclick="fetchContacts()">View All Contacts</button>
+
+<ul id="contactList"></ul>
+</section>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
